@@ -1,0 +1,63 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Environments
+.env
+.venv/
+venv/
+env/
+
+# Node.js
+node_modules/
+
+# Java build artifacts
+target/
+*.class
+.mvn/apache-maven-*/
+
+# Logs
+*.log
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Docker
+.docker/
+
+# Storage data files (keep folders via .gitkeep, plus benchmark scripts and ONNX vision model)
+storage/*
+!storage/**/.gitkeep
+!storage/benchmarks/
+!storage/benchmarks/**
+!storage/models/
+storage/models/*
+!storage/models/vision/
+!storage/models/vision/mnist-8.onnx
+backend-java/storage/*
+!backend-java/storage/**/.gitkeep
+
+# Playwright Test Artifacts (Screenshots, Gifs, Videos, Reports)
+tests/playwright/test-output/
+tests/playwright/playwright-report/
+tests/playwright/results/
+tests/playwright/test-results/
+tests/playwright/blob-report/
+tests/playwright/*.png
+tests/playwright/*.gif
+tests/playwright/*.webm
+tests/playwright/*.mp4
